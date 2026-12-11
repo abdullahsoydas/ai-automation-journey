@@ -1,0 +1,9 @@
+{
+  "toplam_talep": 5,
+  "kategori_sayilari": {
+    "FATURA": 3,
+    "DESTEK": 1,
+    "SIPARIS": 1
+  },
+  "fatura_toplami": 19400
+}

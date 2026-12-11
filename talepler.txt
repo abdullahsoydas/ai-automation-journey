@@ -1,0 +1,9 @@
+FATURA | Ahmet Yilmaz | 4500 TL
+
+
+DESTEK | Zeynep Kaya | Sifre sifirlama talebi
+FATURA | Mehmet Demir | 12800 TL
+
+SIPARIS | Elif Sahin | 3 adet lisans yenileme
+FATURA | Can Ozturk | 2100 TL
+
