@@ -1,0 +1,42 @@
+[
+  {
+    "kategori": "FATURA",
+    "gonderici": "Mehmet Demir",
+    "tutar": 14500,
+    "para_birimi": "TRY",
+    "aciliyet": "ORTA",
+    "kisa_ozet": "Geçen hafta tamamlanan danışmanlık hizmeti için 14.500 TL tutarındaki fatura muhasebe departmanına iletildi."
+  },
+  {
+    "kategori": "DESTEK",
+    "gonderici": "Zeynep Kaya",
+    "tutar": null,
+    "para_birimi": null,
+    "aciliyet": "YUKSEK",
+    "kisa_ozet": "Panel giriş sorunu ve şifre sıfırlama maili gelmemesi."
+  },
+  {
+    "kategori": "FATURA",
+    "gonderici": "Can Öztürk",
+    "tutar": 850,
+    "para_birimi": "USD",
+    "aciliyet": "YUKSEK",
+    "kisa_ozet": "Bulut sunucu yenileme faturası 850 USD tutarında ve ödeme tarihi Cuma."
+  },
+  {
+    "kategori": "SIPARIS",
+    "gonderici": "Elif Şahin",
+    "tutar": null,
+    "para_birimi": null,
+    "aciliyet": "ORTA",
+    "kisa_ozet": "Yeni katılan 4 çalışan için yıllık yazılım lisansı talep ediliyor."
+  },
+  {
+    "kategori": "DIGER",
+    "gonderici": "Ahmet",
+    "tutar": null,
+    "para_birimi": null,
+    "aciliyet": "DUSUK",
+    "kisa_ozet": "Haftaya pazartesi saat 10:00'da sunum üzerinden geçilecek."
+  }
+]
