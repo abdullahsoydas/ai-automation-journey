@@ -1,0 +1,75 @@
+{
+  "olusturulma_zamani": "2026-12-16T20:49:41.657689",
+  "toplam_islenen_mail": 5,
+  "kategori_dagilimi": {
+    "FATURA": 2,
+    "DESTEK": 1,
+    "SIPARIS": 1,
+    "DIGER": 1
+  },
+  "toplam_fatura_try": 58082.34,
+  "acil_talep_sayisi": 2,
+  "acil_talepler": [
+    {
+      "kategori": "DESTEK",
+      "gonderici": "Zeynep Kaya",
+      "tutar": null,
+      "para_birimi": null,
+      "aciliyet": "YUKSEK",
+      "kisa_ozet": "Panel giriş sorunu ve şifre sıfırlama maili gelmemesi."
+    },
+    {
+      "kategori": "FATURA",
+      "gonderici": "Can Öztürk",
+      "tutar": 850.0,
+      "para_birimi": "USD",
+      "aciliyet": "YUKSEK",
+      "kisa_ozet": "Bulut sunucu yenileme faturası 850 USD tutarında ve ödeme tarihi Cuma günüdür.",
+      "tutar_try": 43582.34
+    }
+  ],
+  "tum_talepler": [
+    {
+      "kategori": "FATURA",
+      "gonderici": "Mehmet Demir",
+      "tutar": 14500.0,
+      "para_birimi": "TRY",
+      "aciliyet": "ORTA",
+      "kisa_ozet": "Geçen hafta tamamlanan danışmanlık hizmeti için 14.500 TL tutarındaki faturayı muhasebe departmanına ilettim.",
+      "tutar_try": 14500.0
+    },
+    {
+      "kategori": "DESTEK",
+      "gonderici": "Zeynep Kaya",
+      "tutar": null,
+      "para_birimi": null,
+      "aciliyet": "YUKSEK",
+      "kisa_ozet": "Panel giriş sorunu ve şifre sıfırlama maili gelmemesi."
+    },
+    {
+      "kategori": "FATURA",
+      "gonderici": "Can Öztürk",
+      "tutar": 850.0,
+      "para_birimi": "USD",
+      "aciliyet": "YUKSEK",
+      "kisa_ozet": "Bulut sunucu yenileme faturası 850 USD tutarında ve ödeme tarihi Cuma günüdür.",
+      "tutar_try": 43582.34
+    },
+    {
+      "kategori": "SIPARIS",
+      "gonderici": "Elif Şahin",
+      "tutar": null,
+      "para_birimi": null,
+      "aciliyet": "ORTA",
+      "kisa_ozet": "Yeni katılan 4 çalışan için yıllık yazılım lisansı teklifi talep ediliyor."
+    },
+    {
+      "kategori": "DIGER",
+      "gonderici": "Ahmet",
+      "tutar": null,
+      "para_birimi": null,
+      "aciliyet": "DUSUK",
+      "kisa_ozet": "Haftaya pazartesi saat 10:00'da sunum üzerinden geçilmesi."
+    }
+  ]
+}
